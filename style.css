@@ -42,10 +42,7 @@ body {
   color: white;
 }
 
-
-
 .section {
-  scroll-margin-top: 50px;
   padding: 80px 40px;
   border-bottom: 1px solid #26262a;
 }
@@ -67,11 +64,6 @@ body {
   text-decoration: underline;
 }
 
-.tag {
-  cursor: pointer;
-  transition: 0.2s;
-}
-
 .tag:hover {
   background-color: #18c7f3;
   border-color: #18c7f3;
@@ -85,6 +77,7 @@ body {
   justify-content: space-between;
   align-items: center;
   margin-top: 60px;
+  margin-bottom: 40px;
 }
 
 .hello {
@@ -94,7 +87,6 @@ body {
 }
 
 .text {
-  width: 50%;
 }
 
 .text h1 {
@@ -108,7 +100,6 @@ body {
 }
 
 .stats {
-  width: 25%;
   text-align: right;
 }
 
@@ -138,12 +129,6 @@ body {
   margin-top: 15px;
 }
 
-.small-title {
-  margin-top: 60px;
-  font-size: 14px;
-  letter-spacing: 2px;
-}
-
 .projects {
   display: flex;
   gap: 20px;
@@ -154,10 +139,6 @@ body {
   background-color: #141416;
   border: 1px solid #26262a;
   padding: 20px;
-}
-
-.project h4 {
-  margin: 8px 0 4px 0;
 }
 
 .project p {
@@ -182,7 +163,7 @@ body {
   color: #bbb;
 }
 
-.box p.red {
+.box p.blue {
   color: #18c7f3;
 }
 
@@ -193,8 +174,9 @@ body {
   margin: 4px 4px 0 0;
   font-size: 12px;
   color: #ccc;
+  cursor: pointer;
+  transition: 0.2s;
 }
-
 
 /* SSSS*/
 html {
@@ -272,19 +254,71 @@ html {
     flex-direction: column;
   }
 
-  .text, .stats {
-    width: 100%;
-  }
-
-  .stats {
-    text-align: left;
-  }
-
   .big-word {
     font-size: 58px;
   }
 
   .navbar a {
     margin-left: 12px;
+  }
+}
+
+body {
+  padding-top: 55px;
+}
+
+.section {
+  scroll-margin-top: 55px;
+}
+
+.text {
+  width: 33%;
+}
+
+.photo-wrap {
+  width: 34%;
+  display: flex;
+  justify-content: center;   }
+
+.photo {
+  width: 4230x;
+  height: 540px;
+  object-fit: cover;
+  display: block;
+  border: 1px solid #18c7f3;
+}
+
+.stats {
+  width: 33%;
+  text-align: right;
+}
+
+/* phone */
+@media (max-width: 800px) {
+  .text, .photo-wrap, .stats {
+    width: 100%;
+  }
+
+  .photo-wrap {
+    justify-content: flex-start;
+  }
+  .stats {
+    text-align: left;
+  }
+}
+
+
+.home {
+  min-height: calc(100vh - 55px);   
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;         
+}
+
+@media (max-width: 800px) {
+  .photo {
+    width: 220px;
+    height: 290px;
   }
 }
