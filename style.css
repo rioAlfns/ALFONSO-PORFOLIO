@@ -6,8 +6,8 @@ body {
   margin: 0;
 }
 
-.red {
-  color: #e11d2e;
+.blue {
+  color: #18c7f3;
 }
 * ---------- NAV BAR ---------- */
 .navbar {
@@ -23,7 +23,7 @@ body {
 }
 
 .navbar h3 {
-  color: #e11d2e;
+  color: #18c7f3;
   margin: 0;
 }
 
@@ -50,4 +50,26 @@ body {
   padding: 20px;
   color: gray;
   font-size: 13px;
+}
+
+.box a {
+  color: white;
+  text-decoration: none;
+}
+
+.box a:hover {
+  color: #18c7f3;
+  text-decoration: underline;
+}
+
+.tag {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.tag:hover {
+  background-color: #18c7f3;
+  border-color: #18c7f3;
+  color: #0b0b0c;
+  transform: translateY(-3px);
 }
